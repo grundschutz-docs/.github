@@ -23,13 +23,4 @@ Informationstechnik (BSI).
 Open source. The code is under MIT (docs, rag) or Apache-2.0 (catalog); the catalog content stays under CC BY-SA 4.0,
 like the BSI's original. Each repository states the details.
 
-<a href="https://grundschutz-docs.de">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/grundschutz-docs/.github/main/profile/images/home-dark.png">
-    <img alt="Start page of grundschutz-docs.de: the headline 'Grundschutz++, lesbar aufbereitet', on the right an excerpt of the BSI's catalog entry for a requirement and below it the readable requirement it becomes" src="https://raw.githubusercontent.com/grundschutz-docs/.github/main/profile/images/home-light.png" width="720">
-  </picture>
-</a>
-<br>
-<sub>The start page: an excerpt of the BSI's catalog entry and the readable requirement it becomes. German UI, English landing page at <a href="https://grundschutz-docs.de/en/">/en/</a>.</sub>
-
-**[→ grundschutz-docs.de](https://grundschutz-docs.de)** · [Source code and README](https://github.com/grundschutz-docs/docs#readme)
+**[→ grundschutz-docs.de](https://grundschutz-docs.de)** · German UI, English landing page at [/en/](https://grundschutz-docs.de/en/)
